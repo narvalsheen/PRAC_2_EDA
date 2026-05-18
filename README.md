@@ -4,7 +4,7 @@ NOTES IMPORTANTS
 Disposeu de diversos tests que us poden ajudar a detectar errors en la vostra implementació. Tingueu present que aquest programa pot no ser capaç de detectar totes les errades presents...
 L’ús d’estructures no treballades a l’assignatura o en assignatures prèvies (com ara els Java Streams) implicarà un 0 de la pràctica. En cas de dubte, aprofiteu les classes de pràctiques per preguntar-ho. L’ús d’instruccions break o continue dins de bucles implicarà una penalització que pot suposar el suspens de la pràctica.
 
-·--------·--------·--------·--------·--------·--------·--------
+·--------·--------·--------·--------·--------·--------·--------·
 
 INSTRUCCIONS per l’entrega
 
